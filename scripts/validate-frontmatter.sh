@@ -35,7 +35,8 @@ while read -r file; do
   CHECKED=$((CHECKED + 1))
 
   # 检查是否有 frontmatter（frontmatter 在文件头部，以 --- 包围）
-  if ! head -n 1 "$file" | grep -q "^---$"; then
+  FIRST_LINE=$(head -n 1 "$file" | tr -d '\r')
+  if [[ "$FIRST_LINE" != "---" ]]; then
     echo "  $file: 缺少 frontmatter"
     ERRORS=$((ERRORS + 1))
     continue
@@ -46,21 +47,21 @@ while read -r file; do
 
   # 检查必填字段
   for field in "${REQUIRED_FIELDS[@]}"; do
-    if ! echo "$FRONTMATTER" | grep -q "^$field:"; then
+    if ! echo "$FRONTMATTER" | grep -q "^$field:" 2>/dev/null; then
       echo "  $file: 缺少字段 '$field'"
       ERRORS=$((ERRORS + 1))
     fi
   done
 
   # 校验日期格式 (YYYY-MM-DD)
-  DATE_VALUE=$(echo "$FRONTMATTER" | grep "^date:" | sed 's/date: *//')
+  DATE_VALUE=$(echo "$FRONTMATTER" | grep "^date:" 2>/dev/null | sed 's/date: *//' || echo "")
   if [[ -n "$DATE_VALUE" ]] && ! [[ "$DATE_VALUE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
     echo "  $file: 日期格式错误 '$DATE_VALUE' (应为 YYYY-MM-DD)"
     ERRORS=$((ERRORS + 1))
   fi
 
   # 校验 lang 字段值
-  LANG_VALUE=$(echo "$FRONTMATTER" | grep "^lang:" | sed 's/lang: *//')
+  LANG_VALUE=$(echo "$FRONTMATTER" | grep "^lang:" 2>/dev/null | sed 's/lang: *//' || echo "")
   if [[ -n "$LANG_VALUE" ]] && [[ "$LANG_VALUE" != "zh" && "$LANG_VALUE" != "en" ]]; then
     echo "  $file: lang 字段值错误 '$LANG_VALUE' (应为 zh 或 en)"
     ERRORS=$((ERRORS + 1))
