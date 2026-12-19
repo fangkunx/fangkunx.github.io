@@ -20,8 +20,19 @@
               "icon": "lucide-file",
               "title": "方   坤"
             }
+          },
+          {
+            "id": "33b028c83bb875ab",
+            "type": "leaf",
+            "state": {
+              "type": "hearth-home-view",
+              "state": {},
+              "icon": "hearth-crystal-themed",
+              "title": "主页"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -201,11 +212,11 @@
   },
   "active": "030d42a9e18e77e4",
   "lastOpenFiles": [
+    "docs/posts/resume/方   坤.md",
     "README.md.tmp.20708.93bccfdbcbb8",
     "README.md.tmp.20708.91b36959735a",
     "README.md.tmp.20708.5bcbb7c2042f",
     "docs/index.md.tmp.20708.a5ad5a95a227",
-    "docs/posts/resume/方   坤.md",
     "docs/posts/trending-github/2026-october-week3-trending.md",
     "docs/posts/prompt/2.通用提示词.md",
     "docs/posts/resume",
@@ -216,7 +227,6 @@
     "workers/blog-stats/README.md",
     "workers/blog-stats/README.md.tmp.18892.a6bfd2095ee5",
     "workers/blog-stats/wrangler.toml",
-    "workers/blog-stats/wrangler.toml.tmp.18892.c526221fd558",
     "docs/posts/prompt/novel-to-comic-prompt-summary.md",
     "docs/posts/prompt/index.md",
     "docs/posts/raycast/raycast-overview.md",

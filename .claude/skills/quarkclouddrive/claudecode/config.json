@@ -1,0 +1,18 @@
+{
+  "deviceId": "d81b56502a674c7d608ee946f404426b",
+  "platform": "LENOVO",
+  "currentUserId": "e53d42e4449a41e29f51ac5adda455f8",
+  "agent_auth": {
+    "claudecode": {
+      "userId": "e53d42e4449a41e29f51ac5adda455f8",
+      "login_time": 1797673475733
+    }
+  },
+  "e53d42e4449a41e29f51ac5adda455f8": {
+    "accessToken": "~1Y3lgyWaZ6Vrzoam_m3MCWD7-PrTxy8wUXMv77uQx2oGc7qnWGPTx2X4g0l7Rr1XmqwgYcG0trvjclfieI36Gz6H9QO00gtZzy2t9RTEPuu9-T8X_-BWs5Hlj5JIsd6jdvHch-NL1fcHY9Fo9U_LIgNLMo6C9x-tvRPdkci3lRQiYuSVRjoo_uoBCSW2umJwUevxpZTA2OcPNT10-8Z2DZKEr8tErLMOqucewjHYi7-wlbzTG7rB42Z9MY75ZQVvzlZD4jC-jaxsocMvcE-9brlPfuCj4br6GhKcZRD7dVRk9h9oPIphhx69fBm_YWS15dHcbutIjlgqShm9wxSRJSladE7Dwo5yXNxC7p65TI_7w3Z7fR9qRqKLljqGTIyj59oUWTJqWljRFyARk7Im4gA3yEmJDY9Io-dESBH1ukxxtIcYJ1h9eHv8s6XjTjRr4sn-4r5DMZ8uCgGLwaXxPaRFQJ1AqMMHdh_6X33_isa8ZgMyMRZft",
+    "refreshToken": "eyJhbGciOiJIUzI1NiIsIlR5cGUiOiJKd3QiLCJ0eXAiOiJKV1QifQ.eyJvcGVuSWQiOiJlNTNkNDJlNDQ0OWE0MWUyOWY1MWFjNWFkZGE0NTVmOCIsImV4cCI6MTgxMzIyNTQzMywidG9rZW4iOiI1MGQ4M2Q2YzFhMzM0ZmYxOTk1YjBkNTViZTFmNjgxNSJ9.HtTVC5w05NzHPylsXXi3b82G9C7Y3KpbdLgozRH42eo",
+    "clientToken": "",
+    "userId": "e53d42e4449a41e29f51ac5adda455f8",
+    "update_time": 1797673475733
+  }
+}
